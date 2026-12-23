@@ -1,0 +1,83 @@
+{
+  "format": "nolook",
+  "version": 1,
+  "exportedAt": "2026-12-23T14:47:56.794399",
+  "blocks": [
+    {
+      "id": "d2050cd0f678",
+      "name": "Doomsday",
+      "color": "teal",
+      "iconText": "D",
+      "iconName": null,
+      "presetId": null,
+      "keywords": [
+        "Doom*",
+        "Avenger*",
+        "Marvel*",
+        "MCU",
+        "Dottor Destino",
+        "Robert Downey Jr",
+        "RDJ",
+        "Infinity Vision",
+        "Secret Wars",
+        "Russo*"
+      ],
+      "spoilerWords": [
+        "spoil*",
+        "leak*",
+        "ending",
+        "finale",
+        "post-credit",
+        "post credit",
+        "cameo",
+        "muore",
+        "morti",
+        "deaths",
+        "dies",
+        "killed",
+        "ucciso",
+        "sorpresa",
+        "ritorna",
+        "returns"
+      ],
+      "topicWords": [
+        "Doom*",
+        "Avenger*",
+        "Marvel*",
+        "MCU",
+        "Destino",
+        "Secret Wars",
+        "Thor",
+        "Loki",
+        "Spider-Man",
+        "Iron Man",
+        "Captain America",
+        "Fantastici Quattro",
+        "Fantastic Four",
+        "X-Men",
+        "Multiverso",
+        "Multiverse",
+        "Thanos",
+        "Kang"
+      ],
+      "sites": [],
+      "apps": [],
+      "allow": [],
+      "enabled": true,
+      "schedule": {
+        "always": true
+      },
+      "lock": "none",
+      "lockedUntil": null,
+      "earlyUnlock": "both",
+      "waitMinutes": 30,
+      "sentence": "",
+      "relockMinutes": 60,
+      "emergencyPerMonth": 3,
+      "matchMode": "blur",
+      "imageText": false,
+      "createdAt": "2026-12-23T14:12:57.809563",
+      "updatedAt": "2026-12-23T14:46:34.379190"
+    }
+  ]
+}
